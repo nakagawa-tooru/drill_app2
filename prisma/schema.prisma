@@ -18,3 +18,10 @@ model post{
   memo String
   created_at DateTime @default(now())
 }
+
+model account{
+  name String @id
+  age Int
+  place String
+  sex String
+}
