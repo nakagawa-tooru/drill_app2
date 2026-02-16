@@ -57,3 +57,16 @@ h1{
   font-size: .9rem;
   color: rgb(69, 67, 67);
 }
+
+.account-wrapper{
+  max-width: 60vw;
+  width: 500px;
+  background-color: #fff;
+  text-align: center;
+}
+.account-form input{
+  width: 80%;
+}
+.account-form select{
+  width: 30%;
+}

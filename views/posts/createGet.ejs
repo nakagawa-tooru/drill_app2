@@ -6,7 +6,21 @@
     <script src="../../public/js/index.js"></script>
   </head>
   <body>
+    <div id="menuWin" class="menu-window" style="right: -300px;">
+      <ul class="menu-lists">
+        <li>タイムライン</li>
+        <li><a href="accounts">友達一覧</a></li>
+        <li><a href="accounts/create">アカウント登録</a></li>
+        <li>設定</li>
+      </ul>
+    </div>
+
     <h1>新規投稿ページ</h1>
+    <div id="menuBtn" class="menu-btn">
+      <span class="menu-line1"></span>
+      <span class="menu-line2"></span>
+      <span class="menu-line3"></span>
+    </div>
     <form action="/posts/create" method="post">
       <input type="text" name="memo">
       <button type="submit">送信</button>

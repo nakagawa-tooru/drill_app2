@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>アカウント作成</title>
+    <link rel="stylesheet" href="/public/css/style.css" type="text/css">
+    <script src="../../public/js/index.js"></script>
+  </head>
+  <body>
+    <div id="menuWin" class="menu-window" style="right: -300px;">
+      <ul class="menu-lists">
+        <li>タイムライン</li>
+        <li><a href="accounts">友達一覧</a></li>
+        <li><a href="accounts/create">アカウント登録</a></li>
+        <li>設定</li>
+      </ul>
+    </div>
+    <h1>アカウント作成</h1>
+    <div id="menuBtn" class="menu-btn">
+      <span class="menu-line1"></span>
+      <span class="menu-line2"></span>
+      <span class="menu-line3"></span>
+    </div>
+    <div class="account-wrapper">
+      <form action="accounts/create" method="post" class="account-form">
+        <input type="text" placeholder="NAME" name="name">
+        <input type="text" placeholder="AGE" name="age">
+        <input type="text" placeholder="PLACE" name="place">
+        <select name="sex" id="sex">
+          <option value="">選択してください</option>
+          <option value="Male">Male</option>
+          <option value="Female">Female</option>
+        </select>
+      </form>
+    </div>
+  </body>
+</html>
