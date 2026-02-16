@@ -38,7 +38,6 @@ h1{
   top: 0;
   right: -300px;
   z-index: 99;
-  pointer-events: none;
   transition: right .5s ease;
 }
 
