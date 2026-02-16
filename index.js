@@ -1,7 +1,7 @@
 const express = require("express");
 const app = express();
 
-//ejsを読み込み
+//テンプレートエンジンにejsを使用するよう設定
 app.set("view engine", "ejs");
 
 //ルーティングの読み込み
